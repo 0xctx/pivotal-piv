@@ -1,0 +1,39 @@
+{
+ "db-health": {
+  "missing": []
+ },
+ "doctor": {
+  "kind": "doctor",
+  "last_end": "2026-12-18T21:30:51Z",
+  "last_status": "ok"
+ },
+ "learn": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
+  ]
+ },
+ "piv": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
+  ]
+ },
+ "prd": {
+  "missing": [
+   "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
+  ]
+ },
+ "site": {
+  "defer_since": null,
+  "defers": 0,
+  "every": null,
+  "kind": "script",
+  "last_end": "2026-12-18T21:30:51Z",
+  "last_start": "2026-12-18T21:30:34Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "50392380682",
+  "waiting": {}
+ }
+}
