@@ -1,6 +1,17 @@
 {
  "db-health": {
-  "missing": []
+  "defer_since": null,
+  "defers": 0,
+  "every": "3d",
+  "kind": "script",
+  "last_end": "2026-12-19T01:25:22Z",
+  "last_start": "2026-12-19T01:25:03Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "50425018901",
+  "waiting": {}
  },
  "doctor": {
   "kind": "doctor",
@@ -8,9 +19,17 @@
   "last_status": "ok"
  },
  "learn": {
+  "every": "7d",
+  "kind": "agent",
+  "last_end": "2026-12-19T01:25:22Z",
+  "last_start": "2026-12-19T01:24:57Z",
+  "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
-  ]
+  ],
+  "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
+  "run": "50425018901",
+  "waiting": {}
  },
  "piv": {
   "missing": [
