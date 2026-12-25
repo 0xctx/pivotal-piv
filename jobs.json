@@ -4,13 +4,13 @@
   "defers": 0,
   "every": "3d",
   "kind": "script",
-  "last_end": "2026-12-22T03:58:33Z",
-  "last_start": "2026-12-22T03:58:17Z",
+  "last_end": "2026-12-25T10:48:40Z",
+  "last_start": "2026-12-25T10:48:23Z",
   "last_status": "ok",
   "missing": [],
   "next_try": null,
   "reason": "",
-  "run": "50967750187",
+  "run": "51772958614",
   "waiting": {}
  },
  "doctor": {
