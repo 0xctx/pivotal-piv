@@ -13,8 +13,8 @@
   "learn": {
    "every": "7d",
    "kind": "agent",
-   "last_end": "2026-12-19T01:25:22Z",
-   "last_start": "2026-12-19T01:24:57Z",
+   "last_end": "2026-12-26T03:08:02Z",
+   "last_start": "2026-12-26T03:07:50Z",
    "last_status": "needs-setup",
    "next_try": null,
    "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
@@ -156,8 +156,29 @@
    "status": "ok",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-26T03:07:50Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "learn",
+   "leg": "learn-1",
+   "merged": null,
+   "model": "builder",
+   "pr": null,
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
+   "review": "checker",
+   "rounds": 0,
+   "run": "51888207608",
+   "start": "2026-12-26T03:07:50Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-25T10:48:40Z"
+ "updated": "2026-12-26T03:08:02Z"
 }
